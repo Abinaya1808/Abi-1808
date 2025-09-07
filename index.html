@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Abinaya D - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">MY PORTFOLIO </div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Hi, I'm <span>Abinaya D</span></h1>
+      <p>II nd Year | Computer Science | Learner</p>
+        <a href="#skills" class="btn hero-btn">View My Work</a>
+    </div>
+  </header>
+
+  <!-- About Me -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I am Abinaya D, a passionate learner currently pursuing my 
+      Bachelor of Science in Computer Science with data science at 
+      <strong>Vidhya Sagar Women’s College</strong>.  
+      As a dedicated student, I am deeply interested in coding, software development, and 
+      exploring how technology shapes our world. Over time, I have developed a strong foundation in programming 
+      and problem-solving, while also nurturing my creative side through design and innovation.  
+      My academic journey reflects my commitment to excellence and curiosity for continuous learning.  
+      Beyond academics, I enjoy experimenting with new tools, building small projects, 
+      and upgrading my technical knowledge. My ultimate goal is to build a career where I can 
+      combine my skills, creativity, and dedication to make meaningful contributions in the 
+      ever-growing field of Computer Science.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <ul>
+      <li>MS Word</li>
+      <li>PowerPoint</li>
+      <li>Java</li>
+      <li>Graphic Designing</li>
+      <li>Node js</li>
+    </ul>
+  </section>
+
+  <!-- Certificates -->
+  <section id="certificates" class="certificates">
+    <h2>Certificates</h2>
+    <div class="cert-grid">
+      <a href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:833f4cc3-c284-4b40-8787-759db99c9181" class="cert-card">Certificate 1</a>
+      <a href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:62f374b7-8745-47ae-85cb-f887a01c6513" class="cert-card">Certificate 2</a>
+      <a href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:89e9774e-fc8e-4968-ba27-5c9a6dbdbbf4" class="cert-card">Certificate 3</a>
+      <a href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:636a2b21-3c27-4691-8c5a-071658019288" class="cert-card">Certificate 4</a>
+      <a href="https://acrobat.adobe.com/id/urn:aaid:sc:AP:40f2acb9-0817-4322-b4c8-8f895968ef70" class="cert-card">Certificate 5</a>
+    </div>
+   
+  </section>
+
+    <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card" onclick="openPopup('proj1')">Portfolio Website</div>
+      <div class="project-card" onclick="openPopup('proj2')">Digital Clock</div>
+    </div>
+  </section>
+
+  <!-- Project Popups -->
+  <div class="popup" id="proj1">
+  <div class="popup-content">
+    <span class="close">&times;</span>
+    <h3>Portfolio Website</h3>
+    <p>A personal portfolio showcasing my skills, certificates, projects, and contact details. Built with HTML, CSS, and JavaScript.</p>
+    <p><strong>Tech Stack:</strong> HTML, CSS, JS</p>
+  </div>
+</div>
+
+<div class="popup" id="proj2">
+  <div class="popup-content">
+    <span class="close">&times;</span>
+    <h3>Digital clock</h3>
+    <p>A mini project to watch time and to set timers.</p>
+    <p><strong>Tech Stack:</strong> Html</p>
+  </div>
+  </div>
+
+    <!-- Hobbies & Interests -->
+  <section id="hobbies" class="hobbies">
+    <h2>Hobbies & Interests</h2>
+    <ul class="hobby-list">
+      <li>🎵 Listening to Music</li>
+      <li>💻 Learning Coding</li>
+      <li>📚 Reading Books</li>
+      <li>🍳 Cooking</li>
+      <li>🎨 Drawing</li>
+      <li>🌍 Exploring New Tech</li>
+    </ul>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <p>"Abinaya is a quick learner and always eager to explore new technologies. Her creativity makes her stand out in projects."</p>
+        <h4>- Professor, Vidhya Sagar Women’s College</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>"Her dedication and hard work during group projects show her strong teamwork skills and passion for coding."</p>
+        <h4>- Classmate</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>"Abinaya has a great balance of technical skills and creativity. She constantly improves and never stops learning."</p>
+        <h4>- Mentor</h4>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Information</h2>
+    <p>📞9626079772 </p>
+    <p>📧 abinayadillibabu2008@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Abinaya D | My Digital Portfolio</p>
+  </footer>
+
+  <!-- Certificate Popup -->
+  <div class="popup" id="certPopup">
+    <div class="popup-content">
+      <span class="close">&times;</span>
+      <h3>Certificate Processing</h3>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

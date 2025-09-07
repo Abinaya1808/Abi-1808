@@ -1,0 +1,219 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6fb;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background:linear-gradient(135deg,black, #1e3a8a);
+  padding: 15px 40px;
+  z-index: 1000;
+}
+.navbar .logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.7s;
+}
+.nav-links li a:hover {
+  color: gold;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 70vh;
+  background: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1470&q=80") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color:white;
+  margin-top: 60px;
+}
+.hero .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(10, 25, 74, 0.3);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+.hero h1 span {
+  color: #FFD700;
+}
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 25px;
+  background: linear-gradient(135deg,black, #1e3a8a);
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover { background: #1e3a8a; }
+.btn.secondary {
+  background: linear-gradient(135deg,black,#1e3a8a);
+  color: white;
+}
+.btn.secondary:hover { background: royalblue; }
+
+/* Sections */
+section {
+  padding: 90px 30px;
+  text-align: center;
+}
+.about, .contact { background:white }
+.skills, .projects { background: #dbf3fa; }
+
+/* Skills */
+.skills li {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  background: linear-gradient(135deg,black, #1e3a8a);;
+  color: white;
+  border-radius: 20px;
+  transition: transform 0.3s;
+}
+.skills li:hover { transform: scale(1.1); }
+
+/* Certificates */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+.cert-card {
+  padding: 40px 20px;
+  background: linear-gradient(135deg, black, #1e3a8a);
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.cert-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Projects */
+.project-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.project-card {
+  padding: 40px;
+  background: linear-gradient(135deg, #1e3a8a, black);
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Popup */
+.popup {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+.popup-content {
+  background:  linear-gradient(135deg, #1e3a8a,grey);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  animation: popupAnim 0.6s ease;
+}
+@keyframes popupAnim {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.popup .close {
+  float: right;
+  font-size: 20px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #1e3a8a,black);
+  color: white;
+}
+/* Hobbies */
+.hobbies {
+  background: white;
+}
+.hobby-list {
+  list-style: none;
+  padding: 0;
+}
+.hobby-list li {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, black, #1e3a8a);
+  color: white;
+  border-radius: 20px;
+  transition: transform 0.3s;
+}
+.hobby-list li:hover {
+  transform: scale(1.1);
+}
+
+/* Testimonials */
+.testimonials {
+  background: #dbf3fa;
+}
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.testimonial-card {
+  background: linear-gradient(135deg, black, #1e3a8a);
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+.testimonial-card h4 {
+  margin-top: 10px;
+  font-weight: normal;
+  color: gold;
+}
